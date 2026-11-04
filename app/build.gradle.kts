@@ -51,6 +51,7 @@ dependencies {
     implementation(libs.androidx.compose.material3.window.size.class1)
 
     implementation(libs.androidx.navigation.compose)
+
     implementation(libs.kotlin.parcelize.runtime)
     implementation(libs.kotlin.serialization.json)
 
@@ -100,6 +101,7 @@ dependencies {
     // shadow
     implementation(libs.androidx.cardview)
     implementation(libs.boxshadow)
+    implementation(libs.androidx.ui.graphics)
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
