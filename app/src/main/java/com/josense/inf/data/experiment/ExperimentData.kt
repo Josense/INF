@@ -10,6 +10,7 @@ import com.josense.inf.topic.concurrency.ConcurrencyExperiments
 import com.josense.inf.topic.crossplatform.rn.ReactNativeExperiment
 import com.josense.inf.topic.ipc.broadcast.ImplicitBroadcastsExperiment
 import com.josense.inf.topic.thirdpartylibrary.enrichedmarkdown.EnrichedMarkdownExperiment
+import com.josense.inf.topic.uirender.blur.BlurExperiment
 import com.josense.inf.topic.uirender.custom_compose.CustomComposeExperiment
 import com.josense.inf.topic.uirender.custom_view.CustomViewExperiment
 import com.josense.inf.topic.viewmodel.internals.ViewModelInternalsExperiment
@@ -44,6 +45,7 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
     ExperimentTopic.UiSystem.topicName to mapOf(
         CustomViewExperiment.id to CustomViewExperiment,
         CustomComposeExperiment.id to CustomComposeExperiment,
+        BlurExperiment.id to BlurExperiment,
     ),
     ExperimentTopic.IPC.topicName to mapOf(
         ImplicitBroadcastsExperiment.id to ImplicitBroadcastsExperiment,

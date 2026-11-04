@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="ShadowAttributes">
+        <attr name="shadowColor" format="color" />
+        <attr name="shadowBlurRadius" format="dimension" />
+        <attr name="shadowOffsetX" format="dimension" />
+        <attr name="shadowOffsetY" format="dimension" />
+        <attr name="shadowSpread" format="dimension" />
+    </declare-styleable>
+</resources>
