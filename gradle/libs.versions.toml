@@ -35,6 +35,9 @@ cardview = "1.0.0"
 boxshadow = "1.0.0"
 uiGraphics = "1.12.1"
 
+# xml view
+recyclerview = "1.4.0"
+
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -99,6 +102,9 @@ androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version
 androidx-cardview = { module = "androidx.cardview:cardview", version.ref = "cardview" }
 boxshadow = { module = "io.github.josense:boxshadow", version.ref = "boxshadow" }
 androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics", version.ref = "uiGraphics" }
+
+# xml view
+androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

@@ -103,6 +103,9 @@ dependencies {
     implementation(libs.boxshadow)
     implementation(libs.androidx.ui.graphics)
 
+    // xml view
+    implementation(libs.androidx.recyclerview)
+
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)

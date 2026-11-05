@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.josense.inf.topic.uirender.scroll.CollapsingHeaderLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="#DCE8FF"
+        android:gravity="center"
+        android:text="向上拖动列表，观察 Header" />
+
+    <com.josense.inf.topic.uirender.scroll.NestedScrollChildLayout
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lorem_ipsum"
+            />
+    </com.josense.inf.topic.uirender.scroll.NestedScrollChildLayout>
+
+
+
+</com.josense.inf.topic.uirender.scroll.CollapsingHeaderLayout>

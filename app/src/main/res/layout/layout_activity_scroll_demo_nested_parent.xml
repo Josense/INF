@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.josense.inf.topic.uirender.scroll.CollapsingHeaderLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="#DCE8FF"
+        android:gravity="center"
+        android:text="向上拖动列表，观察 Header" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</com.josense.inf.topic.uirender.scroll.CollapsingHeaderLayout>

@@ -13,6 +13,8 @@ import com.josense.inf.topic.thirdpartylibrary.enrichedmarkdown.EnrichedMarkdown
 import com.josense.inf.topic.uirender.blur.BlurExperiment
 import com.josense.inf.topic.uirender.custom_compose.CustomComposeExperiment
 import com.josense.inf.topic.uirender.custom_view.CustomViewExperiment
+import com.josense.inf.topic.uirender.scroll.ScrollExperiment
+import com.josense.inf.topic.uirender.scroll.TouchExperiment
 import com.josense.inf.topic.viewmodel.internals.ViewModelInternalsExperiment
 import com.josense.inf.topic.viewmodel.lifecycles.ViewModelLifecycleExperiment
 import com.josense.inf.topic.viewmodel.savedstatehandle.ViewModelSavedStateHandleExperiment
@@ -46,6 +48,8 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
         CustomViewExperiment.id to CustomViewExperiment,
         CustomComposeExperiment.id to CustomComposeExperiment,
         BlurExperiment.id to BlurExperiment,
+        TouchExperiment.id to TouchExperiment,
+        ScrollExperiment.id to ScrollExperiment,
     ),
     ExperimentTopic.IPC.topicName to mapOf(
         ImplicitBroadcastsExperiment.id to ImplicitBroadcastsExperiment,

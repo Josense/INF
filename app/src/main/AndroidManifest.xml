@@ -57,6 +57,13 @@
             android:theme="@style/Theme.INFCompat"
             android:windowSoftInputMode="adjustResize">
         </activity>
+
+        <activity
+            android:name=".topic.uirender.scroll.GestureDemoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".topic.uirender.scroll.ScrollDemoActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
