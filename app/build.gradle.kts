@@ -106,6 +106,9 @@ dependencies {
     // xml view
     implementation(libs.androidx.recyclerview)
 
+    // rx
+    implementation(libs.rxkotlin)
+
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
