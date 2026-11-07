@@ -1,4 +1,4 @@
-package com.josense.inf.topic.concurrency.research
+package com.josense.inf.topic.concurrency.coroutine.research
 
 import io.reactivex.rxjava3.core.Completable
 import io.reactivex.rxjava3.kotlin.toObservable

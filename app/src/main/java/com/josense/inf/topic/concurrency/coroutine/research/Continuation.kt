@@ -1,4 +1,4 @@
-package com.josense.inf.topic.concurrency.research
+package com.josense.inf.topic.concurrency.coroutine.research
 
 import android.view.View
 import kotlinx.coroutines.Dispatchers

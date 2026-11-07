@@ -9,6 +9,7 @@ import com.josense.inf.topic.concurrency.coroutine.CoroutineCancellationExperime
 import com.josense.inf.topic.concurrency.coroutine.FlowDemo
 import com.josense.inf.topic.concurrency.coroutine.KotlinIcon
 import com.josense.inf.topic.concurrency.coroutine.callbackconvert.BiometricActivity
+import com.josense.inf.topic.concurrency.coroutine.research.CoroutineConceptActivity
 
 
 val CoroutineBasicExperiment = Experiment(
@@ -56,10 +57,21 @@ val CoroutineFlowExperiment = Experiment(
     topic = ExperimentTopic.Concurrency,
 )
 
+val CoroutineConceptExperiment = Experiment(
+    id = "concurrency_coroutine_concept",
+    name = "协程系统性研究",
+    description = "Android 中的并发",
+    icon = KotlinIcon,
+    pageType = PageType.Activity,
+    activity = CoroutineConceptActivity::class.java,
+    topic = ExperimentTopic.Concurrency,
+)
+
 val ConcurrencyExperiments = listOf(
     CoroutineBasicExperiment,
     CoroutineCancellationExperiment,
     CoroutineCancellationExperiment2,
     CoroutineCallbackConvertExperiment,
     CoroutineFlowExperiment,
+    CoroutineConceptExperiment,
 )

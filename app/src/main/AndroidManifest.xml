@@ -64,6 +64,10 @@
         <activity
             android:name=".topic.uirender.scroll.ScrollDemoActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".topic.concurrency.coroutine.research.CoroutineConceptActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
