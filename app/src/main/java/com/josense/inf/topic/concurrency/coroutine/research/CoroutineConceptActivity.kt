@@ -2,6 +2,8 @@ package com.josense.inf.topic.concurrency.coroutine.research
 
 import android.os.Bundle
 import android.util.Log
+import android.view.LayoutInflater
+import android.view.ViewGroup
 import androidx.activity.ComponentActivity
 import androidx.activity.enableEdgeToEdge
 import androidx.lifecycle.lifecycleScope
@@ -16,8 +18,11 @@ class CoroutineConceptActivity: ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.layout_activity_coroutine_concept)
-        threadLocalDemo()
+        val view = LayoutInflater.from(this).inflate(R.layout.layout_activity_coroutine_concept, window.decorView as ViewGroup, false)
+        setContentView(view)
+        view.setOnClickListener {
+            println("clicked!")
+        }
     }
 
     fun threadLocalDemo() {
