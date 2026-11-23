@@ -16,6 +16,7 @@ material3Adaptive = "1.0.0-alpha06"
 # 三方库
 enrichedMarkdown = "0.3.0"
 kotlinFakerVersion = "1.16.0"
+retrofit = "3.0.0"
 
 # react-native 集成
 brownfieldlib = "0.1.0"
@@ -87,6 +88,9 @@ androidx-compose-material3-window-size-class1 = { module = "androidx.compose.mat
 # third-party libraries
 enriched-markdown-compose = { module = "com.swmansion.enriched.markdown:compose", version.ref = "enrichedMarkdown" }
 serpro69-kotlin-faker = { module = "io.github.serpro69:kotlin-faker", version.ref = "kotlinFakerVersion" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+adapter-rxjava3 = { module = "com.squareup.retrofit2:adapter-rxjava3", version.ref = "retrofit" }
+converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
 
 # react-native 集成
 inf-react-brownfieldlib = { module = "com.infreact:brownfieldlib", version.ref = "brownfieldlib" }

@@ -87,6 +87,9 @@ dependencies {
     // third-party libraries
     implementation(libs.enriched.markdown.compose)  // markdown
     implementation(libs.serpro69.kotlin.faker) // kotlin faker
+    implementation(libs.retrofit)
+    implementation(libs.converter.gson)
+    implementation(libs.adapter.rxjava3)
 
     // react-native 集成
     implementation(libs.inf.react.brownfieldlib)
