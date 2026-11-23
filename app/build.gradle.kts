@@ -9,12 +9,14 @@ plugins {
 android {
     namespace = "com.josense.inf"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     defaultConfig {
         applicationId = "com.josense.inf"
-        minSdk = 24
+        minSdk = 29
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
@@ -112,6 +114,16 @@ dependencies {
 
     // rx
     implementation(libs.rxkotlin)
+
+    // a2ui
+    implementation(libs.androidx.a2ui.compose.material3)
+    implementation(libs.androidx.a2ui.compose.ui)
+    implementation(libs.androidx.a2ui.compose.runtime)
+
+    // remote compose
+    implementation(libs.androidx.compose.remote.creation.compose)
+    implementation(libs.androidx.compose.remote.player.core)
+    implementation(libs.androidx.compose.remote.player.view)
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))

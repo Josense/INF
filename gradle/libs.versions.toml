@@ -42,6 +42,12 @@ recyclerview = "1.4.0"
 # rx
 rxkotlin = "3.0.1"
 
+# a2ui
+composeA2ui = "1.0.0-alpha02"
+
+# remote compose
+remoteCompose = "1.0.0-alpha24"
+
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 
@@ -114,6 +120,16 @@ androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview"
 
 #rx
 rxkotlin = { module = "io.reactivex.rxjava3:rxkotlin", version.ref = "rxkotlin" }
+
+# a2ui
+androidx-a2ui-compose-material3 = { module = "androidx.compose.material3:material3-a2ui", version.ref = "composeA2ui" }
+androidx-a2ui-compose-runtime = { module = "androidx.a2ui.compose:compose-runtime", version.ref = "composeA2ui" }
+androidx-a2ui-compose-ui = { module = "androidx.a2ui.compose:compose-ui", version.ref = "composeA2ui" }
+
+# remote compose
+androidx-compose-remote-creation-compose = { module = "androidx.compose.remote:remote-creation-compose", version.ref = "remoteCompose" }
+androidx-compose-remote-player-core = { module = "androidx.compose.remote:remote-player-core", version.ref = "remoteCompose" }
+androidx-compose-remote-player-view = { module = "androidx.compose.remote:remote-player-view", version.ref = "remoteCompose" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

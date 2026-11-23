@@ -1,9 +1,11 @@
 package com.josense.inf.data.experiment
 
 import android.os.Build
+import com.josense.inf.topic.compose.a2ui.A2UIExperimentsExperiments
 import com.josense.inf.topic.compose.basiclayout.ComposeBasicLayoutExperiments
 import com.josense.inf.topic.compose.layout.LayoutInternalsExperiments
 import com.josense.inf.topic.compose.modifier.ComposeModifierExperiments
+import com.josense.inf.topic.compose.remote.RemoteComposeExperiments
 import com.josense.inf.topic.compose.state.ComposeStateManageExperiments
 import com.josense.inf.topic.compose.touchevent.TouchEventExperiments
 import com.josense.inf.topic.concurrency.ConcurrencyExperiments
@@ -35,6 +37,10 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
             addAll(LayoutInternalsExperiments)
             // 触控交互
             addAll(TouchEventExperiments)
+            // A2UI
+            addAll(A2UIExperimentsExperiments)
+            // remote compose
+            addAll(RemoteComposeExperiments)
         }.reversed().forEach { this[it.id] = it }
     },
     ExperimentTopic.Concurrency.topicName to mutableMapOf<String, Experiment>().apply {
