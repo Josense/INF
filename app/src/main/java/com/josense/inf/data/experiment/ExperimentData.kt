@@ -16,6 +16,7 @@ import com.josense.inf.topic.thirdpartylibrary.retrofit.RetrofitExperiment
 import com.josense.inf.topic.uirender.blur.BlurExperiment
 import com.josense.inf.topic.uirender.custom_compose.CustomComposeExperiment
 import com.josense.inf.topic.uirender.custom_view.CustomViewExperiment
+import com.josense.inf.topic.uirender.recyclerlist.RecyclerViewExperiment
 import com.josense.inf.topic.uirender.scroll.ScrollExperiment
 import com.josense.inf.topic.uirender.scroll.TouchExperiment
 import com.josense.inf.topic.viewmodel.internals.ViewModelInternalsExperiment
@@ -57,6 +58,7 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
         BlurExperiment.id to BlurExperiment,
         TouchExperiment.id to TouchExperiment,
         ScrollExperiment.id to ScrollExperiment,
+        RecyclerViewExperiment.id to RecyclerViewExperiment,
     ),
     ExperimentTopic.IPC.topicName to mapOf(
         ImplicitBroadcastsExperiment.id to ImplicitBroadcastsExperiment,
