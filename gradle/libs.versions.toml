@@ -48,6 +48,9 @@ composeA2ui = "1.0.0-alpha02"
 # remote compose
 remoteCompose = "1.0.0-alpha24"
 
+# btrace
+btrace = "3.0.0"
+
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 
@@ -130,6 +133,10 @@ androidx-a2ui-compose-ui = { module = "androidx.a2ui.compose:compose-ui", versio
 androidx-compose-remote-creation-compose = { module = "androidx.compose.remote:remote-creation-compose", version.ref = "remoteCompose" }
 androidx-compose-remote-player-core = { module = "androidx.compose.remote:remote-player-core", version.ref = "remoteCompose" }
 androidx-compose-remote-player-view = { module = "androidx.compose.remote:remote-player-view", version.ref = "remoteCompose" }
+
+#btrace
+bytedance-btrace = { module = "com.bytedance.btrace:rhea-inhouse", version.ref = "btrace" }
+bytedance-btrace-noop = { module = "com.bytedance.btrace:rhea-inhouse-noop", version.ref = "btrace" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

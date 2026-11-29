@@ -125,6 +125,15 @@ dependencies {
     implementation(libs.androidx.compose.remote.player.core)
     implementation(libs.androidx.compose.remote.player.view)
 
+
+    // btrace
+    val enableBtrace = true
+    if (enableBtrace) {
+        implementation(libs.bytedance.btrace)
+    } else {
+        implementation(libs.bytedance.btrace.noop)
+    }
+
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)

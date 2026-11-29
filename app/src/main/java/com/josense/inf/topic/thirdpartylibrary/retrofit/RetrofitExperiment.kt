@@ -18,8 +18,9 @@ val RetrofitExperiment = Experiment(
 @Composable
 fun RetrofitExperimentPage() {
     LaunchedEffect(true) {
-        retrofitBasicUsage()
-        okhttpBasicUsage()
+//        retrofitBasicUsage()
+//        okhttpBasicUsage()
+        retrofitGsonUsage()
     }
 }
 
