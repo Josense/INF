@@ -3,9 +3,11 @@ package com.josense.inf
 import android.app.Application
 import android.content.Context
 import com.bytedance.rheatrace.RheaTrace3
+import com.josense.inf.utils.CrashReportTree
+import io.kotzilla.generated.monitoring
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.context.startKoin
-import io.kotzilla.generated.monitoring
+import timber.log.Timber
 
 class INFApplication : Application() {
 
@@ -18,6 +20,11 @@ class INFApplication : Application() {
     }
     override fun onCreate() {
         super.onCreate()
+        if (BuildConfig.DEBUG) {
+            Timber.plant(Timber.DebugTree())
+        } else {
+            Timber.plant(CrashReportTree())
+        }
         startKoin {
             androidContext(this@INFApplication)
             monitoring()

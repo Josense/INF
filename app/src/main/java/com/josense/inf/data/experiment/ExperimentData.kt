@@ -13,6 +13,7 @@ import com.josense.inf.topic.crossplatform.rn.ReactNativeExperiment
 import com.josense.inf.topic.ipc.broadcast.ImplicitBroadcastsExperiment
 import com.josense.inf.topic.thirdpartylibrary.enrichedmarkdown.EnrichedMarkdownExperiment
 import com.josense.inf.topic.thirdpartylibrary.retrofit.RetrofitExperiment
+import com.josense.inf.topic.thirdpartylibrary.timber.TimberLogExperiment
 import com.josense.inf.topic.uirender.blur.BlurExperiment
 import com.josense.inf.topic.uirender.custom_compose.CustomComposeExperiment
 import com.josense.inf.topic.uirender.custom_view.CustomViewExperiment
@@ -69,6 +70,7 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
     ExperimentTopic.ThirdPartyLibrary.topicName to mapOf(
         EnrichedMarkdownExperiment.id to EnrichedMarkdownExperiment,
         RetrofitExperiment.id to RetrofitExperiment,
+        TimberLogExperiment.id to TimberLogExperiment,
     ),
 )
 

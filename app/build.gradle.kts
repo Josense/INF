@@ -134,6 +134,9 @@ dependencies {
         implementation(libs.bytedance.btrace.noop)
     }
 
+    // timber 日志库
+    implementation(libs.timber)
+
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
@@ -141,4 +144,7 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+
+    // 查看 agp 源码
+    compileOnly("com.android.tools.build:gradle:9.5.3")
 }

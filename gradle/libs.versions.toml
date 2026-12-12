@@ -51,6 +51,9 @@ remoteCompose = "1.0.0-alpha24"
 # btrace
 btrace = "3.0.0"
 
+# timber 日志库
+timber = "5.0.1"
+
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 
@@ -137,6 +140,9 @@ androidx-compose-remote-player-view = { module = "androidx.compose.remote:remote
 #btrace
 bytedance-btrace = { module = "com.bytedance.btrace:rhea-inhouse", version.ref = "btrace" }
 bytedance-btrace-noop = { module = "com.bytedance.btrace:rhea-inhouse-noop", version.ref = "btrace" }
+
+# timber 日志库
+timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
