@@ -69,6 +69,12 @@
         <activity
             android:name=".topic.concurrency.coroutine.research.CoroutineConceptActivity"
             android:exported="false" />
+
+        <!-- 补充声明 BlockCanary 的展示页面并显式指定 exported -->
+        <activity
+            android:name="com.github.moduth.blockcanary.ui.DisplayActivity"
+            android:exported="true"
+            tools:node="merge" />
     </application>
 
 </manifest>

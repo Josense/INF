@@ -137,7 +137,15 @@ dependencies {
     // timber 日志库
     implementation(libs.timber)
 
+    // LeakCanary
+    debugImplementation(libs.leakcanary.android)
+    releaseImplementation(libs.leakcanary.android.release)
+
+    // BlockCanary
+    debugImplementation(libs.blockcanary.android)
+
     testImplementation(libs.junit)
+
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)

@@ -3,6 +3,8 @@ package com.josense.inf
 import android.app.Application
 import android.content.Context
 import com.bytedance.rheatrace.RheaTrace3
+import com.github.moduth.blockcanary.BlockCanary
+import com.github.moduth.blockcanary.BlockCanaryContext
 import com.josense.inf.utils.CrashReportTree
 import io.kotzilla.generated.monitoring
 import org.koin.android.ext.koin.androidContext
@@ -25,6 +27,7 @@ class INFApplication : Application() {
         } else {
             Timber.plant(CrashReportTree())
         }
+        BlockCanary.install(this, BlockCanaryContext()).start()
         startKoin {
             androidContext(this@INFApplication)
             monitoring()

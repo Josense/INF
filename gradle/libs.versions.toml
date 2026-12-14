@@ -54,6 +54,11 @@ btrace = "3.0.0"
 # timber 日志库
 timber = "5.0.1"
 
+# LeakCanary
+leakcanaryAndroid = "2.14"
+# BlockCanary
+blockcanaryAndroid = "1.5.0"
+
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 
@@ -143,6 +148,14 @@ bytedance-btrace-noop = { module = "com.bytedance.btrace:rhea-inhouse-noop", ver
 
 # timber 日志库
 timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
+
+# LeakCanary
+leakcanary-android = { module = "com.squareup.leakcanary:leakcanary-android", version.ref = "leakcanaryAndroid" }
+leakcanary-android-release = { module = "com.squareup.leakcanary:leakcanary-android-release", version.ref = "leakcanaryAndroid" }
+
+# BlockCanary
+blockcanary-android = { module = "com.github.markzhai:blockcanary-android", version.ref = "blockcanaryAndroid" }
+
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
