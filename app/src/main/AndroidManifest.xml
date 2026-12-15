@@ -62,6 +62,10 @@
         <activity
             android:name=".topic.uirender.scroll.GestureDemoActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".topic.uirender.view_system_internals.ViewSystemInternalsActivity"
+            android:exported="false" />
         <activity
             android:name=".topic.uirender.scroll.ScrollDemoActivity"
             android:exported="false" />
