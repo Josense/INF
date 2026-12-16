@@ -21,6 +21,10 @@ android {
         versionCode = 1
         versionName = "1.0"
 
+        val amapKey = providers.gradleProperty("AMAP_API_KEY").orNull.orEmpty().trim()
+        manifestPlaceholders["AMAP_API_KEY"] = amapKey
+        buildConfigField("boolean", "HAS_AMAP_KEY", amapKey.isNotEmpty().toString())
+
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -87,6 +91,7 @@ dependencies {
     implementation(libs.kotzilla.sdk.compose)
 
     // third-party libraries
+    implementation(libs.amap)
     implementation(libs.enriched.markdown.compose)  // markdown
     implementation(libs.serpro69.kotlin.faker) // kotlin faker
     implementation(libs.retrofit)

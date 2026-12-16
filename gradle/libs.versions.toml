@@ -17,6 +17,7 @@ material3Adaptive = "1.0.0-alpha06"
 enrichedMarkdown = "0.3.0"
 kotlinFakerVersion = "1.16.0"
 retrofit = "3.0.0"
+amap = "11.3.100_loc11.3.101_sea9.8.1"
 
 # react-native 集成
 brownfieldlib = "0.1.0"
@@ -103,6 +104,7 @@ androidx-compose-material3-adaptive = { module = "androidx.compose.material3.ada
 androidx-compose-material3-window-size-class1 = { module = "androidx.compose.material3:material3-window-size-class" }
 
 # third-party libraries
+amap = { module = "com.amap.api:3dmap-location-search", version.ref = "amap" }
 enriched-markdown-compose = { module = "com.swmansion.enriched.markdown:compose", version.ref = "enrichedMarkdown" }
 serpro69-kotlin-faker = { module = "io.github.serpro69:kotlin-faker", version.ref = "kotlinFakerVersion" }
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }

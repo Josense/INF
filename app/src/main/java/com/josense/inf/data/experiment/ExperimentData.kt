@@ -11,6 +11,7 @@ import com.josense.inf.topic.compose.touchevent.TouchEventExperiments
 import com.josense.inf.topic.concurrency.ConcurrencyExperiments
 import com.josense.inf.topic.crossplatform.rn.ReactNativeExperiment
 import com.josense.inf.topic.ipc.broadcast.ImplicitBroadcastsExperiment
+import com.josense.inf.topic.thirdpartylibrary.amap.AMapExperiment
 import com.josense.inf.topic.thirdpartylibrary.enrichedmarkdown.EnrichedMarkdownExperiment
 import com.josense.inf.topic.thirdpartylibrary.retrofit.RetrofitExperiment
 import com.josense.inf.topic.thirdpartylibrary.timber.TimberLogExperiment
@@ -73,6 +74,7 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
         EnrichedMarkdownExperiment.id to EnrichedMarkdownExperiment,
         RetrofitExperiment.id to RetrofitExperiment,
         TimberLogExperiment.id to TimberLogExperiment,
+        AMapExperiment.id to AMapExperiment,
     ),
 )
 
