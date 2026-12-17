@@ -3,6 +3,7 @@ package com.josense.inf.topic.uirender.recyclerlist.recipes
 import android.app.AlertDialog
 import android.graphics.Color
 import android.os.Bundle
+import android.util.Log
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
@@ -17,6 +18,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.recyclerview.widget.RecyclerView
 import com.josense.inf.R
+import com.josense.inf.ui.exposure.trackExposures
 import kotlinx.coroutines.launch
 
 class RecipeListActivity : ComponentActivity() {
@@ -34,6 +36,13 @@ class RecipeListActivity : ComponentActivity() {
         val list = findViewById<RecyclerView>(R.id.recipe_list)
         val adapter = RecipeAdapter(::showRecipe)
         list.adapter = adapter
+        list.trackExposures(
+            owner = this,
+            threshold = 0.5f,
+            itemKey = { position -> adapter.currentList.getOrNull(position)?.id },
+        ) { id, position, ratio ->
+            Log.d("RecipeExposure", "id=$id position=$position visible=${ratio * 100}%")
+        }
 
         val loading = findViewById<View>(R.id.recipe_loading)
         val message = findViewById<TextView>(R.id.recipe_message)
