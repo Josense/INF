@@ -75,6 +75,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".topic.uirender.recyclerlist.recipes.RecipeListActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".topic.concurrency.coroutine.research.CoroutineConceptActivity"
             android:exported="false" />
 
