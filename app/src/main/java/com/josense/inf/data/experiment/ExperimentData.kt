@@ -9,6 +9,8 @@ import com.josense.inf.topic.compose.remote.RemoteComposeExperiments
 import com.josense.inf.topic.compose.state.ComposeStateManageExperiments
 import com.josense.inf.topic.compose.touchevent.TouchEventExperiments
 import com.josense.inf.topic.concurrency.ConcurrencyExperiments
+import com.josense.inf.topic.crossplatform.jsbridge.JsBridgeExperiment
+import com.josense.inf.topic.crossplatform.jsi.JsiExperiment
 import com.josense.inf.topic.crossplatform.rn.ReactNativeExperiment
 import com.josense.inf.topic.ipc.broadcast.ImplicitBroadcastsExperiment
 import com.josense.inf.topic.thirdpartylibrary.amap.AMapExperiment
@@ -71,6 +73,8 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
     ),
     ExperimentTopic.CrossPlatform.topicName to mapOf(
         ReactNativeExperiment.id to ReactNativeExperiment,
+        JsBridgeExperiment.id to JsBridgeExperiment,
+        JsiExperiment.id to JsiExperiment,
     ),
     ExperimentTopic.ThirdPartyLibrary.topicName to mapOf(
         EnrichedMarkdownExperiment.id to EnrichedMarkdownExperiment,

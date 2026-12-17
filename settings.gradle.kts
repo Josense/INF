@@ -37,4 +37,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "INF"
 include(":app")
- 
+include(":jsi-demo")

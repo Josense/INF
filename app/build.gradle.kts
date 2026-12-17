@@ -100,6 +100,7 @@ dependencies {
 
     // react-native 集成
     implementation(libs.inf.react.brownfieldlib)
+    implementation(project(":jsi-demo"))
 
     // 图片加载
     implementation(libs.coil.compose)
