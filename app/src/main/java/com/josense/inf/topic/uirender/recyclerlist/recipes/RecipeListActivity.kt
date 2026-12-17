@@ -18,7 +18,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.recyclerview.widget.RecyclerView
 import com.josense.inf.R
-import com.josense.inf.ui.exposure.trackExposures
+import com.josense.inf.ui.exposure.trackExposuresOnEvents
 import kotlinx.coroutines.launch
 
 class RecipeListActivity : ComponentActivity() {
@@ -36,7 +36,7 @@ class RecipeListActivity : ComponentActivity() {
         val list = findViewById<RecyclerView>(R.id.recipe_list)
         val adapter = RecipeAdapter(::showRecipe)
         list.adapter = adapter
-        list.trackExposures(
+        list.trackExposuresOnEvents(
             owner = this,
             threshold = 0.5f,
             itemKey = { position -> adapter.currentList.getOrNull(position)?.id },
