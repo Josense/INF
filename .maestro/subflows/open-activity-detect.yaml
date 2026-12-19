@@ -1,0 +1,6 @@
+appId: com.josense.inf
+---
+- launchApp:
+    permissions: {}
+- tapOn: "工具"
+- tapOn: "当前 Activity 检测"

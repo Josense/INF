@@ -1,0 +1,18 @@
+appId: com.josense.inf
+name: 检测当前 Activity 并关闭悬浮窗
+onFlowComplete:
+  # 检测结果断言失败时也尝试关闭悬浮窗。
+  - runFlow:
+      when:
+        visible: "关闭悬浮窗显示"
+      commands:
+        - tapOn: "关闭悬浮窗显示"
+---
+- runFlow: subflows/open-activity-detect.yaml
+- runFlow: subflows/activity-detect-ready.yaml
+- tapOn: "开启悬浮窗显示"
+- assertVisible: "关闭悬浮窗显示"
+- assertVisible: 'Package: com\.josense\.inf\s+Activity: com\.josense\.inf\.ui\.tool\.ToolActivity'
+- tapOn: "关闭悬浮窗显示"
+- assertVisible: "开启悬浮窗显示"
+- assertNotVisible: 'Package: com\.josense\.inf\s+Activity: com\.josense\.inf\.ui\.tool\.ToolActivity'

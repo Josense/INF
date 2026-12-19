@@ -1,0 +1,18 @@
+appId: com.josense.inf
+name: 缺少权限时禁止开启悬浮窗
+---
+- runFlow: open-activity-detect.yaml
+- assertVisible: "当前 Activity 检测"
+- assertVisible: "${OVERLAY_LABEL}"
+- assertVisible: "${USAGE_LABEL}"
+# 两个权限入口的文字和图标有相同的文案，检查是否存在禁用的入口。
+- assertNotVisible:
+    enabled: false
+    containsDescendants:
+      - text: "${OVERLAY_LABEL}|${USAGE_LABEL}"
+# Compose 的文字节点和按钮是两个节点，禁用的是父按钮。
+- assertVisible:
+    enabled: false
+    containsChild:
+      text: "开启悬浮窗显示"
+- assertNotVisible: "关闭悬浮窗显示"

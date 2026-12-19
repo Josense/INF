@@ -1,0 +1,12 @@
+appId: com.josense.inf
+name: 当前 Activity 检测页面已就绪
+---
+# 从当前屏幕开始，不重启应用，也不进入系统权限设置。
+- assertVisible: "当前 Activity 检测"
+- assertVisible: "悬浮窗权限已开启"
+- assertVisible: "使用情况访问权限已开启"
+- assertVisible: "开启悬浮窗显示"
+- assertNotVisible:
+    enabled: false
+    containsChild:
+      text: "开启悬浮窗显示"
