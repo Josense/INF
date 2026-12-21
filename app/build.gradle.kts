@@ -43,6 +43,7 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+        viewBinding = true
     }
 
     packaging {
@@ -117,6 +118,8 @@ dependencies {
 
     // xml view
     implementation(libs.androidx.recyclerview)
+    implementation(libs.androidx.viewpager2)
+    implementation(libs.google.material)
 
     // rx
     implementation(libs.rxkotlin)

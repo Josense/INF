@@ -30,14 +30,14 @@ internal data class Recipe(
 )
 
 @Keep
-private data class RecipeResponse(val recipes: List<Recipe>)
+internal data class RecipeResponse(val recipes: List<Recipe>)
 
-private interface RecipeApi {
+internal interface RecipeApi {
     @GET("recipes?limit=50")
     suspend fun getRecipes(): RecipeResponse
 }
 
-private val recipeApi by lazy {
+internal val recipeApi by lazy {
     Retrofit.Builder()
         .baseUrl("https://dummyjson.com/")
         .addConverterFactory(GsonConverterFactory.create())

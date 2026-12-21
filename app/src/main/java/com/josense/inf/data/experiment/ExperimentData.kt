@@ -23,6 +23,7 @@ import com.josense.inf.topic.uirender.custom_compose.CustomComposeExperiment
 import com.josense.inf.topic.uirender.custom_view.CustomViewExperiment
 import com.josense.inf.topic.uirender.recyclerlist.RecyclerViewExperiment
 import com.josense.inf.topic.uirender.recyclerlist.recipes.RecipeListExperiment
+import com.josense.inf.topic.uirender.recyclerlist.pager.MultiTabListExperiment
 import com.josense.inf.topic.uirender.scroll.ScrollExperiment
 import com.josense.inf.topic.uirender.scroll.TouchExperiment
 import com.josense.inf.topic.uirender.view_system_internals.ViewSystemInternalsExperiment
@@ -67,6 +68,7 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
         ScrollExperiment.id to ScrollExperiment,
         RecyclerViewExperiment.id to RecyclerViewExperiment,
         RecipeListExperiment.id to RecipeListExperiment,
+        MultiTabListExperiment.id to MultiTabListExperiment,
         ViewSystemInternalsExperiment.id to ViewSystemInternalsExperiment,
     ),
     ExperimentTopic.IPC.topicName to mapOf(

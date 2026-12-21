@@ -79,6 +79,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".topic.uirender.recyclerlist.pager.MultiTabListActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".topic.concurrency.coroutine.research.CoroutineConceptActivity"
             android:exported="false" />
 

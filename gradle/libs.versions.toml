@@ -39,6 +39,8 @@ uiGraphics = "1.12.1"
 
 # xml view
 recyclerview = "1.4.0"
+viewpager2 = "1.1.0"
+materialVersion = "1.14.0"
 
 # rx
 rxkotlin = "3.0.1"
@@ -130,6 +132,9 @@ androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics", ve
 
 # xml view
 androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+androidx-viewpager2 = { group = "androidx.viewpager2", name = "viewpager2", version.ref = "viewpager2" }
+google-material = { module = "com.google.android.material:material", version.ref = "materialVersion" }
+
 
 #rx
 rxkotlin = { module = "io.reactivex.rxjava3:rxkotlin", version.ref = "rxkotlin" }
