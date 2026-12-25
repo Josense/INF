@@ -8,5 +8,6 @@ enum class ExperimentTopic(val topicName: String) {
     IPC("IPC"),
     CrossPlatform("CrossPlatform"),
     ThirdPartyLibrary("ThirdPartyLibrary"),
+    AudioVideo("AudioVideo"),
     ;
 }

@@ -1,6 +1,7 @@
 package com.josense.inf.data.experiment
 
 import android.os.Build
+import com.josense.inf.topic.audiovideo.AudioVideoExperiments
 import com.josense.inf.topic.compose.a2ui.A2UIExperimentsExperiments
 import com.josense.inf.topic.compose.basiclayout.ComposeBasicLayoutExperiments
 import com.josense.inf.topic.compose.layout.LayoutInternalsExperiments
@@ -86,6 +87,7 @@ val ExperimentsData: Map<String, Map<String, Experiment>> = mapOf(
         TimberLogExperiment.id to TimberLogExperiment,
         AMapExperiment.id to AMapExperiment,
     ),
+    ExperimentTopic.AudioVideo.topicName to AudioVideoExperiments.associateBy { it.id },
 )
 
 
