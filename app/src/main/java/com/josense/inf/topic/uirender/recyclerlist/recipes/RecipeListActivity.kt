@@ -17,6 +17,9 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.recyclerview.widget.RecyclerView
+import androidx.recyclerview.widget.RecyclerView.SCROLL_STATE_DRAGGING
+import androidx.recyclerview.widget.RecyclerView.SCROLL_STATE_IDLE
+import androidx.recyclerview.widget.RecyclerView.SCROLL_STATE_SETTLING
 import com.josense.inf.R
 import com.josense.inf.ui.exposure.trackExposuresOnEvents
 import kotlinx.coroutines.launch
@@ -24,6 +27,19 @@ import kotlinx.coroutines.launch
 class RecipeListActivity : ComponentActivity() {
     private val viewModel by viewModels<RecipeListViewModel>()
     private var detailsDialog: AlertDialog? = null
+
+    val scrollListener = object : RecyclerView.OnScrollListener() {
+        override fun onScrollStateChanged(recyclerView: RecyclerView, newState: Int) {
+            val state = when (newState) {
+                SCROLL_STATE_IDLE -> "IDLE"
+                SCROLL_STATE_DRAGGING -> "DRAGGING"
+                SCROLL_STATE_SETTLING -> "SETTLING"
+                else -> "UNKNOWN"
+            }
+            Log.d("Scroll", "newState: $state")
+        }
+    }
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -43,6 +59,8 @@ class RecipeListActivity : ComponentActivity() {
         ) { id, position, ratio ->
             Log.d("RecipeExposure", "id=$id position=$position visible=${ratio * 100}%")
         }
+
+        list.addOnScrollListener(scrollListener)
 
         val loading = findViewById<View>(R.id.recipe_loading)
         val message = findViewById<TextView>(R.id.recipe_message)
@@ -85,6 +103,7 @@ class RecipeListActivity : ComponentActivity() {
 
     override fun onDestroy() {
         detailsDialog?.dismiss()
+        findViewById<RecyclerView>(R.id.recipe_list).removeOnScrollListener(scrollListener)
         super.onDestroy()
     }
 }
